@@ -1,5 +1,3 @@
-# Utilisation de GameTemplate
-
 Préparer le cahier des charges pour votre mini-jeu, 
 Lister les valeurs qui peuvent être changée ou doivent être mise en place. (Spawn(s), minPlayer, nombre de Team{couleur, spawn, nombre de joueur maxi}, etc..)
 
