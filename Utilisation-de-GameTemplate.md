@@ -1,5 +1,5 @@
-Préparer le cahier des charges pour votre mini-jeu, 
-Lister les valeurs qui peuvent être changée ou doivent être mise en place. (Spawn(s), minPlayer, nombre de Team{couleur, spawn, nombre de joueur maxi}, etc..)
+Préparez le cahier des charges pour votre mini-jeu, 
+Listez les valeurs qui peuvent être changée ou doivent être mise en place. (Spawn(s), minPlayer, nombre de Team{couleur, spawn, nombre de joueur maxi}, etc..)
 
 ## Configuration:
 ### Modèle (fr.ilicos.gameTemplate.mode.config.Config): 
